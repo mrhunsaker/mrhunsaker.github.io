@@ -32,11 +32,11 @@
 
 - title: BrailleBlaster Training
   url: /BrailleBlaster_Training/
-  description: Training materials for BrailleBlaster v3.x for braille transcribers, teachers of blind students, and new transcribers
+  description: Training materials for BrailleBlaster version 3.2
 
 - title: Teacher LLM Training
   url: /Teacher_LLM_Training/
-  description: LLM training resources for teachers of students with visual impairments
+  description: LLM training for teachers of students with visual impairments
 
 - title: VI-Focused Coding Curricula
   url: /VI_Focused_Coding_Curricula/

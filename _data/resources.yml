@@ -41,3 +41,15 @@
 - title: VI-Focused Coding Curricula
   url: /VI_Focused_Coding_Curricula/
   description: Four complete introductory programming curricula adapted for visually impaired students who use screen readers
+
+- title: BrailleBlaster Manual
+  url: /BrailleBlaster_Manual/
+  description: Manual and guide for BrailleBlaster 3.3 and newer
+
+- title: Student Vibe Code Programming
+  url: /StudentVibeCodeProgramming/
+  description: Curriculum that takes students with visual impairments from vibe coding to programming
+
+- title: Student LLM Training
+  url: /Student_LLM_Training/
+  description: LLM training for 6th-12th grade students

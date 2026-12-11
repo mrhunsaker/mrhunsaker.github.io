@@ -70,3 +70,15 @@
 - title: TactiDiagram
   url: /TactiDiagram/
   description: Turns textbook diagrams into print-ready tactile graphics with Braille labels, entirely in the browser
+
+- title: BrailleZephyr-NG
+  url: /BrailleZephyr-NG/
+  description: 6-key braille entry based on the original BrailleZephyr
+
+- title: OpenTactileAbacus
+  url: /OpenTactileAbacus/
+  description: 3D-printable tactile abacus for visually impaired users
+
+- title: Whisper OBS Pipeline
+  url: /whisper-obs-pipeline/
+  description: Processes videos of screen-reader demos with whisper.cpp to maximize multi-channel transcription fidelity

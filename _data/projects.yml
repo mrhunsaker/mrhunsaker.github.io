@@ -82,3 +82,11 @@
 - title: Whisper OBS Pipeline
   url: /whisper-obs-pipeline/
   description: Processes videos of screen-reader demos with whisper.cpp to maximize multi-channel transcription fidelity
+
+- title: Eye Gaze Tracking
+  url: /Eye_gaze_tracking/
+  description: Head movement safe eye gaze tracking tool
+
+- title: Salient Features for CVI
+  url: /Salient-features-for-CVI/
+  description: App to generate images for use with students with CVI, emphasizing salient features

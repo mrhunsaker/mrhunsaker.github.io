@@ -4,42 +4,67 @@ layout: archive
 
 {{ content }}
 
-<h3 class="archive__subtitle">{{ site.data.ui-text[site.locale].recent_posts | default: "Projects" }}</h3>
+{% if site.data.latest and site.data.latest.size > 0 %}
+  <h3 class="archive__subtitle">Latest Resources</h3>
+  <ul class="latest-resources-list">
+    {% for p in site.data.latest %}
+      <li>
+        <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
+        {% if p.description %} — {{ p.description }}{% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+{% endif %}
 
-{% if site.data.projects and site.data.projects.size > 0 %}
+{% if site.data.projects and site.data.projects.sections %}
   <h3 class="archive__subtitle">Professional Projects</h3>
-  <ul class="projects-list">
-    {% for p in site.data.projects %}
-      <li>
-        <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
-        {% if p.description %} — {{ p.description }}{% endif %}
-      </li>
-    {% endfor %}
-  </ul>
+  {% for section in site.data.projects.sections %}
+    {% if section.items and section.items.size > 0 %}
+      <h4 class="archive__subtitle">{{ section.heading }}</h4>
+      <ul class="projects-list">
+        {% for p in section.items %}
+          <li>
+            <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
+            {% if p.description %} — {{ p.description }}{% endif %}
+          </li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+  {% endfor %}
 {% endif %}
 
-{% if site.data.projects and site.data.projects.size > 0 %}
+{% if site.data.personal and site.data.personal.sections %}
   <h3 class="archive__subtitle">Personal Projects</h3>
-  <ul class="projects-list">
-    {% for p in site.data.personal %}
-      <li>
-        <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
-        {% if p.description %} — {{ p.description }}{% endif %}
-      </li>
-    {% endfor %}
-  </ul>
+  {% for section in site.data.personal.sections %}
+    <h4 class="archive__subtitle">{{ section.heading }}</h4>
+    {% if section.items and section.items.size > 0 %}
+      <ul class="projects-list">
+        {% for p in section.items %}
+          <li>
+            <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
+            {% if p.description %} — {{ p.description }}{% endif %}
+          </li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+  {% endfor %}
 {% endif %}
 
-{% if site.data.projects and site.data.projects.size > 0 %}
+{% if site.data.resources and site.data.resources.sections %}
   <h3 class="archive__subtitle">Instructional Materials</h3>
-  <ul class="resources-list">
-    {% for p in site.data.resources %}
-      <li>
-        <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
-        {% if p.description %} — {{ p.description }}{% endif %}
-      </li>
-    {% endfor %}
-  </ul>
+  {% for section in site.data.resources.sections %}
+    {% if section.items and section.items.size > 0 %}
+      <h4 class="archive__subtitle">{{ section.heading }}</h4>
+      <ul class="resources-list">
+        {% for p in section.items %}
+          <li>
+            <a href="{{ p.url | relative_url }}">{{ p.title }}</a>
+            {% if p.description %} — {{ p.description }}{% endif %}
+          </li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+  {% endfor %}
 {% endif %}
 
 {% if paginator %}

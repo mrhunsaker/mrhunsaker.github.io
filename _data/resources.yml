@@ -1,55 +1,61 @@
 ## Instructional Materials shown on the home page splash.
 ## Each entry needs `title` and `url`; `description` is optional.
 ## Files in _data/ are loaded by Jekyll as site.data.<filename>
+## Items within each subheading are sorted alphabetically by title.
 
-- title: TVI Resources Home Page
-  url: https://TVIResources.github.io
-  description: Central hub for 3D printing, technology, and coding resources related to Teaching Visually Impaired Students
+sections:
+  - heading: "Curricula and Teaching Resources"
+    items:
+      - title: 3D Printing Resources Catalog
+        url: https://mrhunsaker.github.io/3dprint/
+        description: Internal Catalog of compelted projects avaiable for Davis School District Teachers to Order. Also has training, self guided lesson plans, and instructions on how to make puppets
 
-- title: TVI Resources Instructional Site
-  url: https://mrhunsaker.github.io/tviresources.github.io/
-  description: Website with instructional resources for teachers of visually impaired and blind students
+      - title: BrailleBlaster Manual
+        url: /BrailleBlaster_Manual/
+        description: Manual and guide for BrailleBlaster 3.3 and newer
 
-- title: 3D Printing Resources Catalog
-  url: https://mrhunsaker.github.io/3dprint/
-  description: Internal Catalog of compelted projects avaiable for Davis School District Teachers to Order. Also has training, self guided lesson plans, and instructions on how to make puppets
+      - title: BrailleBlaster Training
+        url: /BrailleBlaster_Training/
+        description: Training materials for BrailleBlaster version 3.2
 
-- title: Introduction to Coding Python with a Screenreader
-  url: https://vscode.dev/edu?courseId=df2f45f9-e840-409f-b2bc-7666056c961b&workspace-scheme=vscode-edu-workspace
-  description: A fully screenreader accessible course to learn Python coding using Visual Studio Code Online
+      - title: Introduction to Coding Python with a Screenreader
+        url: https://vscode.dev/edu?courseId=df2f45f9-e840-409f-b2bc-7666056c961b&workspace-scheme=vscode-edu-workspace
+        description: A fully screenreader accessible course to learn Python coding using Visual Studio Code Online
 
-- title: ebraille 1.0 specifications
-  url: https://daisy.github.io/ebraille/published/1.0/
-  description: Specifications for the ebraille format version 1.0
+      - title: Student LLM Training
+        url: /Student_LLM_Training/
+        description: LLM training for 6th-12th grade students
 
-- title: Hippocampus Tracing Protocol
-  url: /Hippocampus_Protocol/
-  description: Manual tracing protocol for the rhesus macaque hippocampus
+      - title: Student Vibe Code Programming
+        url: /StudentVibeCodeProgramming/
+        description: Curriculum that takes students with visual impairments from vibe coding to programming
 
-- title: Switch Access Instructions
-  url: /SwitchAccessInstructions/
-  description: Instructions for setting up and using accessibility switches in an educational setting
+      - title: Switch Access Instructions
+        url: /SwitchAccessInstructions/
+        description: Instructions for setting up and using accessibility switches in an educational setting
 
-- title: BrailleBlaster Training
-  url: /BrailleBlaster_Training/
-  description: Training materials for BrailleBlaster version 3.2
+      - title: Teacher LLM Training
+        url: /Teacher_LLM_Training/
+        description: LLM training for teachers of students with visual impairments
 
-- title: Teacher LLM Training
-  url: /Teacher_LLM_Training/
-  description: LLM training for teachers of students with visual impairments
+      - title: TVI Resources Instructional Site
+        url: https://mrhunsaker.github.io/tviresources.github.io/
+        description: Website with instructional resources for teachers of visually impaired and blind students
 
-- title: VI-Focused Coding Curricula
-  url: /VI_Focused_Coding_Curricula/
-  description: Four complete introductory programming curricula adapted for visually impaired students who use screen readers
+      - title: VI-Focused Coding Curricula
+        url: /VI_Focused_Coding_Curricula/
+        description: Four complete introductory programming curricula adapted for visually impaired students who use screen readers
 
-- title: BrailleBlaster Manual
-  url: /BrailleBlaster_Manual/
-  description: Manual and guide for BrailleBlaster 3.3 and newer
+  - heading: "Miscellaneous Resources"
+    items:
+      - title: ebraille 1.0 specifications
+        url: https://daisy.github.io/ebraille/published/1.0/
+        description: Specifications for the ebraille format version 1.0
 
-- title: Student Vibe Code Programming
-  url: /StudentVibeCodeProgramming/
-  description: Curriculum that takes students with visual impairments from vibe coding to programming
+      - title: Hippocampus Tracing Protocol
+        url: /Hippocampus_Protocol/
+        description: Manual tracing protocol for the rhesus macaque hippocampus
 
-- title: Student LLM Training
-  url: /Student_LLM_Training/
-  description: LLM training for 6th-12th grade students
+      - title: TVI Resources Home Page
+        url: https://TVIResources.github.io
+        description: Central hub for 3D printing, technology, and coding resources related to Teaching Visually Impaired Students

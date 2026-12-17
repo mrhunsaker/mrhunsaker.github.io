@@ -1,27 +1,36 @@
 ## Personal Projects shown on the home page splash.
 ## Each entry needs `title` and `url`; `description` is optional.
 ## Files in _data/ are loaded by Jekyll as site.data.<filename>
+## Items within each subheading are sorted alphabetically by title.
 
-- title: Workout Generator
-  url: /Workout_Generator/
-  description: Simple workout plan generator
+sections:
+  - heading: "Personal Tools"
+    items:
+      - title: Notepadia Theia
+        url: /notepadia-theia/
+        description: Attempt at a Notepad++ clone built on the Theia platform
 
-- title: Notepadia Theia
-  url: /notepadia-theia/
-  description: Attempt at a Notepad++ clone built on the Theia platform
+      - title: Workout Generator
+        url: /Workout_Generator/
+        description: Simple workout plan generator
 
-- title: Identification of Neural Markers Accompanying Memory
-  url: /BehavModelsMemoryChapter/
-  description: Chapter on behavioral models of memory and neural markers
+  - heading: "Research Analysis Tools"
+    items: []
 
-- title: Mouse Models of Fragile X Tremor/Ataxia Syndrome
-  url: /CGGKIMotor/
-  description: "Chapter written for Mouse Models of Fragile X Tremor/Ataxia Syndrome, Movement Disorders: Genetics and Models, Second Edition"
+  - heading: "Research Manuscript Archive"
+    items:
+      - title: Hunsaker 2013 - OA Neurosciences
+        url: /Hunsaker_2013_OANeurosciences/
+        description: Manuscript published in OA Neurosciences, Vol 1
 
-- title: Kesner Festschrift Chapter
-  url: /KesnerFestschrift/
-  description: A chapter written in honor of Raymond P. Kesner's Festschrift
+      - title: Identification of Neural Markers Accompanying Memory
+        url: /BehavModelsMemoryChapter/
+        description: Chapter on behavioral models of memory and neural markers
 
-- title: Hunsaker 2013 - OA Neurosciences
-  url: /Hunsaker_2013_OANeurosciences/
-  description: Manuscript published in OA Neurosciences, Vol 1
+      - title: Kesner Festschrift Chapter
+        url: /KesnerFestschrift/
+        description: A chapter written in honor of Raymond P. Kesner's Festschrift
+
+      - title: Mouse Models of Fragile X Tremor/Ataxia Syndrome
+        url: /CGGKIMotor/
+        description: "Chapter written for Mouse Models of Fragile X Tremor/Ataxia Syndrome, Movement Disorders: Genetics and Models, Second Edition"

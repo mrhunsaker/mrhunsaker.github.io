@@ -1,0 +1,14 @@
+## Latest Resources shown at the top of the home page splash.
+## Exactly 3 most recently added items overall (no category labels).
+
+- title: Salient Features for CVI
+  url: /Salient-features-for-CVI/
+  description: App to generate images for use with students with CVI, emphasizing salient features
+
+- title: Eye Gaze Tracking
+  url: /Eye_gaze_tracking/
+  description: Head movement safe eye gaze tracking tool
+
+- title: Whisper OBS Pipeline
+  url: /whisper-obs-pipeline/
+  description: Processes videos of screen-reader demos with whisper.cpp to maximize multi-channel transcription fidelity

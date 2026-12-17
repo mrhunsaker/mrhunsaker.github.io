@@ -1,92 +1,99 @@
 ## Professional Projects shown on the home page splash.
 ## Each entry needs `title` and `url`; `description` is optional.
 ## Files in _data/ are loaded by Jekyll as site.data.<filename>
+## Items within each subheading are sorted alphabetically by title.
 
-- title: 3D Printing Course Curriculum for the Blind and Visually Impaired
-  url: /VI_3DMake_OpenSCAD_Curriculum/
-  description: OpenSCAD lessons for visually Impaired and blind students using OpenSCAD and 3DMake -- made with mdbook.
+sections:
+  - heading: "Data Collection Tools"
+    items:
+      - title: Environmental Object Visual Acuity Calculator
+        url: /EnvironmentalObjectVisualAcuity/
+        description: NiceGUI application to calculate visual acuity using size of objects and distances in the environment
 
+      - title: Eye Gaze Tracking
+        url: /Eye_gaze_tracking/
+        description: Head movement safe eye gaze tracking tool
 
-- title: Graph Digitizer API Documentation
-  url: /Graph_Digitizer_Java_Implementation/
-  description: API documentation for the Java implementation of Graph Digitizer
+      - title: Gaze Tracking
+        url: /GazeTracking/
+        description: Gaze tracking for use in an academic setting
 
-- title: Student Data Tracking and Management
-  url: /StudentGUI_java/
-  description: Java application for tracking and storing student data. Focused on skills development for visually impaired students.
+      - title: Graph Digitizer API Documentation
+        url: /Graph_Digitizer_Java_Implementation/
+        description: API documentation for the Java implementation of Graph Digitizer
 
-- title: 3D Printing Project Tracking GUI
-  url: /3dprint-catalog-tracking-gui/
-  description: Java application for tracking 3D printing projects, including project details, progress, and deadlines.
+      - title: NeuroImaging Codes
+        url: /NeuroImaging_Codes/
+        description: Pipeline for neuroimaging analysis
 
-- title: 3dMake GUI
-  url: /3dmakeGUI/
-  description: GUI for the 3dMake tool
+      - title: Student Data Tracking and Management
+        url: /StudentGUI_java/
+        description: Java application for tracking and storing student data. Focused on skills development for visually impaired students.
 
-- title: 3dMake VS Code Extension
-  url: /3dmake_vscode_extension/
-  description: VS Code Extension for running 3dMake
+  - heading: "Organizational Tools"
+    items:
+      - title: 3D Printing Project Tracking GUI
+        url: /3dprint-catalog-tracking-gui/
+        description: Java application for tracking 3D printing projects, including project details, progress, and deadlines.
 
-- title: Accessibility Project Management
-  url: /AccessibilityProjectmanagement/
-  description: Project management GUI in NiceGUI (Python) for accessible document and object creation professionals
+      - title: Accessibility Project Management
+        url: /AccessibilityProjectmanagement/
+        description: Project management GUI in NiceGUI (Python) for accessible document and object creation professionals
 
-- title: Assistive Switch Interfaces
-  url: /Assistive_Switch_Interfaces/
-  description: C++ code for the ESP32 controlling assistive switch and touch-controlled devices
+  - heading: "Accessibility Resources"
+    items:
+      - title: 3D Printing Course Curriculum for the Blind and Visually Impaired
+        url: /VI_3DMake_OpenSCAD_Curriculum/
+        description: OpenSCAD lessons for visually Impaired and blind students using OpenSCAD and 3DMake -- made with mdbook.
 
-- title: Environmental Object Visual Acuity Calculator
-  url: /EnvironmentalObjectVisualAcuity/
-  description: NiceGUI application to calculate visual acuity using size of objects and distances in the environment
+      - title: 3dMake GUI
+        url: /3dmakeGUI/
+        description: GUI for the 3dMake tool
 
-- title: Folge Accessibility Scripts
-  url: /Folge_Accessibility/
-  description: Post-processing scripts to make outputs from Folge.me accessible for the visually impaired
+      - title: 3dMake VS Code Extension
+        url: /3dmake_vscode_extension/
+        description: VS Code Extension for running 3dMake
 
-- title: Gaze Tracking
-  url: /GazeTracking/
-  description: Gaze tracking for use in an academic setting
+      - title: Assistive Switch Interfaces
+        url: /Assistive_Switch_Interfaces/
+        description: C++ code for the ESP32 controlling assistive switch and touch-controlled devices
 
-- title: NeuroImaging Codes
-  url: /NeuroImaging_Codes/
-  description: Pipeline for neuroimaging analysis
+      - title: Braille Image Transcription
+        url: /Braille-Image-Transcription/
+        description: Python-based program that removes alphanumeric information from images and replaces it with Unicode Braille characters
 
-- title: PlainScript
-  url: /PlainScript/
-  description: Theia-based accessible text and code editor
+      - title: BrailleZephyr-NG
+        url: /BrailleZephyr-NG/
+        description: 6-key braille entry based on the original BrailleZephyr
 
-- title: RB Switch
-  url: /RB_SWITCH/
-  description: Accessibility switch with three buttons for previous, select, and next
+      - title: Folge Accessibility Scripts
+        url: /Folge_Accessibility/
+        description: Post-processing scripts to make outputs from Folge.me accessible for the visually impaired
 
-- title: Braille Image Transcription
-  url: /Braille-Image-Transcription/
-  description: Python-based program that removes alphanumeric information from images and replaces it with Unicode Braille characters
+      - title: OpenTactileAbacus
+        url: /OpenTactileAbacus/
+        description: 3D-printable tactile abacus for visually impaired users
 
-- title: Switch Access iPadOS App
-  url: /Switch_Access_iPadOS_App/
-  description: iPadOS app prototype for teaching and reinforcing switch access to K-12 students with visual impairments and cerebral palsy
+      - title: PlainScript
+        url: /PlainScript/
+        description: Theia-based accessible text and code editor
 
-- title: TactiDiagram
-  url: /TactiDiagram/
-  description: Turns textbook diagrams into print-ready tactile graphics with Braille labels, entirely in the browser
+      - title: RB Switch
+        url: /RB_SWITCH/
+        description: Accessibility switch with three buttons for previous, select, and next
 
-- title: BrailleZephyr-NG
-  url: /BrailleZephyr-NG/
-  description: 6-key braille entry based on the original BrailleZephyr
+      - title: Salient Features for CVI
+        url: /Salient-features-for-CVI/
+        description: App to generate images for use with students with CVI, emphasizing salient features
 
-- title: OpenTactileAbacus
-  url: /OpenTactileAbacus/
-  description: 3D-printable tactile abacus for visually impaired users
+      - title: Switch Access iPadOS App
+        url: /Switch_Access_iPadOS_App/
+        description: iPadOS app prototype for teaching and reinforcing switch access to K-12 students with visual impairments and cerebral palsy
 
-- title: Whisper OBS Pipeline
-  url: /whisper-obs-pipeline/
-  description: Processes videos of screen-reader demos with whisper.cpp to maximize multi-channel transcription fidelity
+      - title: TactiDiagram
+        url: /TactiDiagram/
+        description: Turns textbook diagrams into print-ready tactile graphics with Braille labels, entirely in the browser
 
-- title: Eye Gaze Tracking
-  url: /Eye_gaze_tracking/
-  description: Head movement safe eye gaze tracking tool
-
-- title: Salient Features for CVI
-  url: /Salient-features-for-CVI/
-  description: App to generate images for use with students with CVI, emphasizing salient features
+      - title: Whisper OBS Pipeline
+        url: /whisper-obs-pipeline/
+        description: Processes videos of screen-reader demos with whisper.cpp to maximize multi-channel transcription fidelity

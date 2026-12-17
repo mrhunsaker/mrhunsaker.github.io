@@ -4,7 +4,7 @@
 ## Items within each subheading are sorted alphabetically by title.
 
 sections:
-  - heading: "Data Collection Tools"
+  - heading: Data Collection Tools
     items:
       - title: Environmental Object Visual Acuity Calculator
         url: /EnvironmentalObjectVisualAcuity/
@@ -18,6 +18,10 @@ sections:
         url: /GazeTracking/
         description: Gaze tracking for use in an academic setting
 
+      - title: Graph Digitizer
+        url: /Graph_Digitizer/
+        description: Julia app to mark points on an X/Y plot to save data
+
       - title: Graph Digitizer API Documentation
         url: /Graph_Digitizer_Java_Implementation/
         description: API documentation for the Java implementation of Graph Digitizer
@@ -26,11 +30,15 @@ sections:
         url: /NeuroImaging_Codes/
         description: Pipeline for neuroimaging analysis
 
+      - title: Student Data GUI
+        url: /StudentDataGUI/
+        description: Student data input GUI built with NiceGUI
+
       - title: Student Data Tracking and Management
         url: /StudentGUI_java/
         description: Java application for tracking and storing student data. Focused on skills development for visually impaired students.
 
-  - heading: "Organizational Tools"
+  - heading: Organizational Tools
     items:
       - title: 3D Printing Project Tracking GUI
         url: /3dprint-catalog-tracking-gui/
@@ -40,7 +48,15 @@ sections:
         url: /AccessibilityProjectmanagement/
         description: Project management GUI in NiceGUI (Python) for accessible document and object creation professionals
 
-  - heading: "Accessibility Resources"
+      - title: Braille Proofreading Tracking
+        url: /Braille_Proofreading_Tracking/
+        description: Small Java program to keep track of braille proofreading checklists
+
+      - title: Braille Transcription Ledger
+        url: /BrailleTranscriptionLedger/
+        description: Time ledger for tracking accessible document creation and braille transcription work
+
+  - heading: Accessibility Resources
     items:
       - title: 3D Printing Course Curriculum for the Blind and Visually Impaired
         url: /VI_3DMake_OpenSCAD_Curriculum/
@@ -54,9 +70,17 @@ sections:
         url: /3dmake_vscode_extension/
         description: VS Code Extension for running 3dMake
 
+      - title: Assistive Switch Collection
+        url: /Assistive_Switch_Collection/
+        description: Submodules collection of adaptive switches from around GitHub and the Internet
+
       - title: Assistive Switch Interfaces
         url: /Assistive_Switch_Interfaces/
         description: C++ code for the ESP32 controlling assistive switch and touch-controlled devices
+
+      - title: Braille Front Matter Generator
+        url: /BrailleFrontMatterGenerator/
+        description: JavaFX braille front matter generator replacing functions from BrailleBlaster v1
 
       - title: Braille Image Transcription
         url: /Braille-Image-Transcription/
@@ -69,6 +93,18 @@ sections:
       - title: Folge Accessibility Scripts
         url: /Folge_Accessibility/
         description: Post-processing scripts to make outputs from Folge.me accessible for the visually impaired
+
+      - title: JAWS Script Inactivate Picture Smart AI
+        url: /JAWS_Script_Inactivate_Picture_Smart_AI/
+        description: JAWS script to inactivate Picture Smart AI on a given URL
+
+      - title: Large Print Text Lua System
+        url: /LargePrintText_LuaSystem/
+        description: Port of VistaType Word macros from OCALI to Lua for use with Pandoc
+
+      - title: Maze Generator
+        url: /MazeGenerator/
+        description: Generates SVG and STL labyrinths for teaching braille tracking skills
 
       - title: OpenTactileAbacus
         url: /OpenTactileAbacus/

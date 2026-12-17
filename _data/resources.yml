@@ -4,7 +4,7 @@
 ## Items within each subheading are sorted alphabetically by title.
 
 sections:
-  - heading: "Curricula and Teaching Resources"
+  - heading: Curricula and Teaching Resources
     items:
       - title: 3D Printing Resources Catalog
         url: https://mrhunsaker.github.io/3dprint/
@@ -21,6 +21,10 @@ sections:
       - title: Introduction to Coding Python with a Screenreader
         url: https://vscode.dev/edu?courseId=df2f45f9-e840-409f-b2bc-7666056c961b&workspace-scheme=vscode-edu-workspace
         description: A fully screenreader accessible course to learn Python coding using Visual Studio Code Online
+
+      - title: Introduction to Coding with Python with a Screenreader
+        url: /Intro-to-Coding-with-Python-with-a-Screenreader/
+        description: Introductory course for learning Python coding with a screen reader
 
       - title: Student LLM Training
         url: /Student_LLM_Training/
@@ -46,7 +50,7 @@ sections:
         url: /VI_Focused_Coding_Curricula/
         description: Four complete introductory programming curricula adapted for visually impaired students who use screen readers
 
-  - heading: "Miscellaneous Resources"
+  - heading: Miscellaneous Resources
     items:
       - title: ebraille 1.0 specifications
         url: https://daisy.github.io/ebraille/published/1.0/

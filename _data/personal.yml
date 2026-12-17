@@ -4,7 +4,7 @@
 ## Items within each subheading are sorted alphabetically by title.
 
 sections:
-  - heading: "Personal Tools"
+  - heading: Personal Tools
     items:
       - title: Notepadia Theia
         url: /notepadia-theia/
@@ -14,10 +14,25 @@ sections:
         url: /Workout_Generator/
         description: Simple workout plan generator
 
-  - heading: "Research Analysis Tools"
-    items: []
+  - heading: Research Analysis Tools
+    items:
+      - title: Change Point
+        url: /Change_Point/
+        description: Change point algorithm from Randy Gallistel rewritten in R
 
-  - heading: "Research Manuscript Archive"
+      - title: Miscellaneous Statistics Scripts in R
+        url: /Misc_Statistics_Scripts_R/
+        description: Miscellaneous statistics scripts for data analysis in R
+
+      - title: RShiny Stapplet
+        url: /RShinyStapplet/
+        description: R Shiny clone of Stapplet.com for screen-reader accessibility
+
+      - title: Shiny Behavior Apps
+        url: /ShinyBehaviorApps/
+        description: Shiny apps for behavioral data analysis
+
+  - heading: Research Manuscript Archive
     items:
       - title: Hunsaker 2013 - OA Neurosciences
         url: /Hunsaker_2013_OANeurosciences/
@@ -30,6 +45,10 @@ sections:
       - title: Kesner Festschrift Chapter
         url: /KesnerFestschrift/
         description: A chapter written in honor of Raymond P. Kesner's Festschrift
+
+      - title: MANUSCRIPTS
+        url: /MANUSCRIPTS/
+        description: Published manuscript repository
 
       - title: Mouse Models of Fragile X Tremor/Ataxia Syndrome
         url: /CGGKIMotor/
